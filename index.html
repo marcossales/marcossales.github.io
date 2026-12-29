@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title data-i18n="title">Antônio Marcos | Desenvolvedor de software</title>
+  <meta name="description" content="Antônio Marcos, desenvolvedor de software: websites, aplicações web, desktop e mobile, e integração de sistemas." data-i18n-content="meta.description">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/i18n.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo" data-i18n="skip">Ir para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#inicio">AMVS.dev.br</a>
+      <nav aria-label="Menu principal" data-i18n-aria-label="nav.label">
+        <a href="#servicos" data-i18n="nav.services">Serviços</a>
+        <a href="#sobre-mim" data-i18n="nav.about">Sobre</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label" hidden>
+        <button type="button" data-lang="pt-BR" lang="pt-BR" title="Português" aria-label="PT: Português" aria-pressed="true">PT</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-label="EN: English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="wrap hero" id="inicio">
+      <div>
+        <h1 data-i18n="hero.title">Meu nome é Antônio Marcos.</h1>
+        <p class="lead" data-i18n="hero.text">Trabalho com desenvolvimento de software.</p>
+        <a class="button" href="#contato" data-i18n="hero.cta">Entre em contato</a>
+      </div>
+      <img src="./assets/img/programming.webp" width="900" height="642" alt="">
+    </section>
+
+    <section class="band" id="servicos">
+      <div class="wrap">
+        <h2 data-i18n="services.title">Serviços</h2>
+        <div class="services">
+          <article>
+            <img src="./assets/img/websites.webp" width="900" height="513" alt="" loading="lazy">
+            <h3 data-i18n="services.web.title">Websites e portais institucionais</h3>
+            <p data-i18n="services.web.text">Sites e portais institucionais com conteúdo estático ou dinâmico.</p>
+          </article>
+          <article>
+            <img src="./assets/img/devices.webp" width="900" height="444" alt="" loading="lazy">
+            <h3 data-i18n="services.apps.title">Aplicações para diferentes plataformas</h3>
+            <p data-i18n="services.apps.text">Aplicações web, desktop ou mobile.</p>
+          </article>
+          <article>
+            <img src="./assets/img/integration.webp" width="900" height="490" alt="" loading="lazy">
+            <h3 data-i18n="services.api.title">Integração</h3>
+            <p data-i18n="services.api.text">Integração entre sistemas e aplicações por meio do desenvolvimento de APIs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap about" id="sobre-mim">
+      <div>
+        <h2 data-i18n="about.title">Sobre mim</h2>
+        <p data-i18n="about.text">Formado em Ciência da Computação com especialização em Engenharia de Sistemas. Há mais de 10 anos desenvolvendo.</p>
+        <ul class="areas">
+          <li>Back-end</li>
+          <li>Front-end</li>
+          <li data-i18n="about.database">Banco de dados</li>
+          <li>Mobile</li>
+        </ul>
+        <img src="./assets/img/about.webp" width="900" height="744" alt="" loading="lazy">
+      </div>
+      <div>
+        <h3 id="tech-title" data-i18n="tech.title">Tecnologias</h3>
+        <ul class="bars" aria-labelledby="tech-title">
+          <li class="v25"><span>Java</span><i></i><b>25%</b></li>
+          <li class="v12"><span>HTML</span><i></i><b>12%</b></li>
+          <li class="v12"><span>PostgreSQL</span><i></i><b>12%</b></li>
+          <li class="v10"><span>PHP</span><i></i><b>10%</b></li>
+          <li class="v10"><span>MySQL</span><i></i><b>10%</b></li>
+          <li class="v8"><span>Python</span><i></i><b>8%</b></li>
+          <li class="v8"><span>JavaScript</span><i></i><b>8%</b></li>
+          <li class="v5"><span>C/C++</span><i></i><b>5%</b></li>
+          <li class="v5"><span>CSS</span><i></i><b>5%</b></li>
+          <li class="v5"><span data-i18n="tech.others">Outros</span><i></i><b>5%</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap contact-in">
+        <img src="./assets/img/photo.webp" width="200" height="200" alt="Foto de Antônio Marcos" data-i18n-alt="contact.photo" loading="lazy">
+        <div>
+          <h2 data-i18n="contact.title">Acredita que posso colaborar com o seu projeto?</h2>
+          <p data-i18n="contact.text">Entre em contato.</p>
+          <p class="links">
+            <a class="button" href="mailto:marcos.vs15@gmail.com" data-i18n="contact.email">Enviar e-mail</a>
+            <a class="button ghost" href="https://www.linkedin.com/in/antonio-marcos-vieira-sales" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 AMVS.dev.br</p>
+    <p><span data-i18n="footer.credits">Ilustrações obtidas em</span> <a href="https://undraw.co/" target="_blank" rel="noopener noreferrer">unDraw.co</a></p>
+  </footer>
+</body>
+</html>
